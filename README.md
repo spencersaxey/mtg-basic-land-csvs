@@ -1,6 +1,6 @@
 # mtg-basic-land-csvs
 
-Last updated @ 2026-12-14T13:53:10Z UTC
+Last updated @ 2026-12-15T19:26:15Z UTC
 
 ## Spreadsheets for the MTG Basic Land collectors out there. Updates daily.
 
